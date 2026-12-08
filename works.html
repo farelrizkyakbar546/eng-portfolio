@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Selected Works - Graphic Design and Web Layout Portfolio by Farel Akbar">
+    <title>Selected Works | Farel Akbar</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%231a1a1a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='28' font-weight='bold' fill='%23d4af37'%3EFA%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav class="navbar" aria-label="Main navigation">
+                <a href="index.html" class="logo">Farel <span>Akbar</span></a>
+                <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">&#9776;</button>
+                <ul id="nav-links" class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="works.html" class="active" aria-current="page">Works</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="sitemap.html">Sitemap</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="section section-compact-bottom">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Portfolio Gallery</span>
+                    <h1>Selected Works</h1>
+                    <p>A curated archive of graphic design, promotional assets, and user interface layouts crafted with passion.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-compact-top">
+            <div class="container">
+                <div class="filter-bar" role="group" aria-label="Filter projects by category">
+                    <button type="button" class="filter-btn active" data-filter="all">All Projects</button>
+                    <button type="button" class="filter-btn" data-filter="poster">Poster Design</button>
+                    <button type="button" class="filter-btn" data-filter="promotional">Promotional</button>
+                    <button type="button" class="filter-btn" data-filter="web-ui">Web UI</button>
+                </div>
+                <p id="filter-status" class="filter-status">Showing 4 of 4 projects</p>
+
+                <div class="grid-2-stretch">
+
+                    <article id="coffee-campaign" class="card" data-category="poster">
+                        <img src="images/1_posterkopi.png" alt="Coffee Culture Campaign Poster">
+                        <div class="card-body">
+                            <span class="card-tag">Conceptual Campaign</span>
+                            <h3>Coffee Culture Campaign</h3>
+                            <p>
+                                A minimalist poster series that reimagines coffee consumption as a mindful daily ritual. Blending warm earth tones, bold editorial typography, and flowing abstract elements to evoke sensory tranquility.
+                            </p>
+                            <div class="card-footer">
+                                <div><strong>Category:</strong> Poster Design</div>
+                                <div><strong>Year:</strong> 2023</div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article id="travel-package" class="card" data-category="promotional">
+                        <img src="images/2_posterpaketwisata.png" alt="Family Travel Package Poster">
+                        <div class="card-body">
+                            <span class="card-tag">Information Design</span>
+                            <h3>Family Travel Package</h3>
+                            <p>
+                                A promotional collateral design balancing dense itinerary information with approachable visual clarity. Organized typography hierarchies allow viewers to quickly digest flight schedules and tour pricing.
+                            </p>
+                            <div class="card-footer">
+                                <div><strong>Category:</strong> Promotional Brochure</div>
+                                <div><strong>Year:</strong> 2024</div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article id="brin-portal" class="card" data-category="web-ui">
+                        <img src="images/works/brin_2.jpeg" alt="BRIN LAPAN Web Layout Design">
+                        <div class="card-body">
+                            <span class="card-tag">Web UI &amp; Layout Design</span>
+                            <h3>BRIN / LAPAN Research Portal</h3>
+                            <p>
+                                Documentation from an internship layout redesign for the official BRIN LAPAN web presence. Focused on modernizing navigation pathways and enhancing public accessibility to aerospace research documentation.
+                            </p>
+                            <div class="card-footer">
+                                <div><strong>Category:</strong> UI Design / Internship</div>
+                                <div><strong>Year:</strong> 2023</div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article id="kurma-fest" class="card" data-category="poster">
+                        <img src="images/works/kurma_2.jpg" alt="KURMA FEST 2025 Event Poster — Masjid An-Nahl The Icon BSD">
+                        <div class="card-body">
+                            <span class="card-tag">Community Event Poster</span>
+                            <h3>KURMA FEST 2025 &mdash; Kajian Akbar</h3>
+                            <p>
+                                Event poster design for Kajian Akbar &ldquo;Fear of Missing Out&rdquo; organized by KURMA (Kumpulan Remaja Masjid An-Nahl The Icon BSD). Combines modern grid composition, bold headline typography, and clear event information hierarchy.
+                            </p>
+                            <div class="card-footer">
+                                <div><strong>Category:</strong> Event Poster</div>
+                                <div><strong>Year:</strong> 2025</div>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+
+                <div class="card cta-banner">
+                    <h3>Have an Idea or Collaboration in Mind?</h3>
+                    <p>
+                        I am always open to exploring new graphic design inquiries, freelance collaborations, or creative discussions.
+                    </p>
+                    <div>
+                        <a href="contact.html" class="btn btn-primary">Start a Conversation &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Farel <span>Akbar</span></h3>
+                    <p>Informatics Engineering S-1 | Web Programming 1</p>
+                </div>
+                <ul class="footer-nav">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="works.html">Works</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="sitemap.html">Sitemap</a></li>
+                </ul>
+            </div>
+            <div class="copyright">
+                <p>&copy; <span id="year-display"></span> Farel Akbar. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

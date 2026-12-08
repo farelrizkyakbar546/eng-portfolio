@@ -1,248 +1,160 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Farel Akbar | Portfolio</title>
-
+    <meta name="description" content="Farel Akbar - Personal Portfolio &amp; Graphic Design Showcase">
+    <title>Home | Farel Akbar Portfolio</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%231a1a1a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='28' font-weight='bold' fill='%23d4af37'%3EFA%3C/text%3E%3C/svg%3E">
     <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
 
- 
-
     <header>
-        <nav class="navbar">
-
-            <a href="index.html" class="logo">
-                Farel <span>Akbar</span>
-            </a>
-
-            <button id="menuButton" class="menu-button">
-                ☰
-            </button>
-
-            <ul id="navMenu" class="nav-menu">
-                <li><a href="pages/about.html">About</a></li>
-                <li><a href="pages/skills.html">Skills</a></li>
-                <li><a href="pages/experience.html">Experience</a></li>
-                <li><a href="pages/works.html">Selected Work</a></li>
-                <li><a href="pages/process.html">Process</a></li>
-                <li><a href="pages/contact.html" class="nav-contact">Contact</a></li>
-            </ul>
-
-        </nav>
+        <div class="container">
+            <nav class="navbar" aria-label="Main navigation">
+                <a href="index.html" class="logo">Farel <span>Akbar</span></a>
+                <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">&#9776;</button>
+                <ul id="nav-links" class="nav-links">
+                    <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="works.html">Works</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="sitemap.html">Sitemap</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-
-    
-
     <main>
-
-        <section class="hero">
-
-            <div class="hero-content">
-
-                <p class="eyebrow">
-                    CONCEPTUAL DESIGNER & VISUAL STORYTELLER
-                </p>
-
-                <h1>
-                    Where <span>Vision</span> Meets
-                    <br>
-                    <span>Precision</span> in Design
-                </h1>
-
-                <p class="hero-description">
-                    Creating meaningful visual narratives through strategic
-                    conceptual thinking and meticulous craftsmanship.
-                    Transforming abstract ideas into compelling design experiences.
-                </p>
-
-                <div class="button-group">
-
-                    <a href="pages/works.html" class="button primary-button">
-                        View Selected Work
-                    </a>
-
-                    <a href="pages/contact.html" class="button secondary-button">
-                        Start Conversation
-                    </a>
-
+        <section class="section hero">
+            <div class="container">
+                <div class="hero-content">
+                    <p id="greeting-banner" class="greeting-badge">Welcome to My Portfolio</p>
+                    <span class="eyebrow">Conceptual Designer &amp; Visual Storyteller</span>
+                    <h1>Where <span>Vision</span> Meets<br><span>Precision</span> in Design</h1>
+                    <p class="hero-desc">
+                        Creating meaningful visual narratives through strategic conceptual thinking and meticulous craftsmanship. Blending aesthetic design sensibility with structured web development logic.
+                    </p>
+                    <div class="btn-group">
+                        <a href="works.html" class="btn btn-primary">View Selected Works</a>
+                        <a href="contact.html" class="btn btn-outline">Start Conversation</a>
+                    </div>
                 </div>
 
-                <div class="stats">
-
-                    <div>
+                <div class="stats-grid">
+                    <div class="stat-item">
                         <strong>5+</strong>
-                        <p>PROJECTS</p>
+                        <span>Completed Projects</span>
                     </div>
-
-                    <div>
+                    <div class="stat-item">
                         <strong>100%</strong>
-                        <p>CONCEPT FOCUS</p>
+                        <span>Original Concepts</span>
                     </div>
-
-                    <div>
-                        <strong>∞</strong>
-                        <p>CREATIVE POTENTIAL</p>
+                    <div class="stat-item">
+                        <strong>UNPAM</strong>
+                        <span>Informatics Engineering</span>
                     </div>
-
-                    <div>
-                        <strong>24/7</strong>
-                        <p>DEDICATION</p>
+                    <div class="stat-item">
+                        <strong>2026</strong>
+                        <span>Active Portfolio</span>
                     </div>
-
                 </div>
-
             </div>
-
         </section>
 
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Brief Profile</span>
+                    <h2>A Creative Mind With Strategic Thinking</h2>
+                    <p>A quick glimpse into my creative perspective and technical background.</p>
+                </div>
 
-       
+                <div class="grid-2">
+                    <div class="profile-frame">
+                        <img src="images/profile/profilhome.jpeg" alt="Farel Akbar Profile Picture">
+                    </div>
+                    <div>
+                        <h3>Hello, I'm Farel Akbar</h3>
+                        <p>
+                            I am an undergraduate Informatics Engineering student at <strong>Universitas Pamulang</strong> with a dedicated focus on graphic design, brand identity, and clean web layout architecture.
+                        </p>
+                        <p>
+                            My creative journey began with simple sketches and evolved into a passion for transforming ideas into compelling visual narratives. To me, great design is not only visually pleasing, but also communicates information clearly and purposefully.
+                        </p>
+                        <div class="btn-group">
+                            <a href="about.html" class="btn btn-primary">Read Full Biography &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
         <section class="section">
-
-            <div class="section-heading">
-                <p class="eyebrow">PROFILE</p>
-                <h2>A Creative Mind With Strategic Thinking</h2>
-            </div>
-
-            <div class="intro-grid">
-
-                <div class="profile-image">
-                    <img src="images/profile/profil.jpeg"
-                         alt="Farel Akbar">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Featured Portfolio</span>
+                    <h2>Selected Work</h2>
+                    <p>A curated selection of projects demonstrating conceptual thinking and visual design.</p>
                 </div>
 
-                <div>
+                <div class="grid-2-stretch">
+                    <article class="card">
+                        <img src="images/1_posterkopi.png" alt="Coffee Culture Campaign Poster">
+                        <div class="card-body">
+                            <span class="card-tag">Conceptual Campaign</span>
+                            <h3>Coffee Culture Campaign</h3>
+                            <p>A minimalist poster series exploring coffee consumption as a mindful daily ritual using warm palettes and flowing composition.</p>
+                            <div class="card-footer">
+                                <span>Tools: Canva / Illustrator</span>
+                                <a href="works.html#coffee-campaign" class="btn btn-outline btn-sm">View Details &rarr;</a>
+                            </div>
+                        </div>
+                    </article>
 
-                    <p>
-                        A premium conceptual designer with a refined approach
-                        to visual storytelling. My journey began with simple
-                        sketches and evolved into a passion for transforming
-                        ideas into compelling visual narratives through
-                        strategic thinking and meticulous craftsmanship.
-                    </p>
-
-                    <a href="pages/about.html" class="text-link">
-                        Learn more about me →
-                    </a>
-
+                    <article class="card">
+                        <img src="images/2_posterpaketwisata.png" alt="Family Travel Package Poster">
+                        <div class="card-body">
+                            <span class="card-tag">Information Design</span>
+                            <h3>Family Travel Package</h3>
+                            <p>A vibrant promotional layout balancing dense tour details with clean visual hierarchy and family-friendly aesthetics.</p>
+                            <div class="card-footer">
+                                <span>Tools: Canva / Photoshop</span>
+                                <a href="works.html#travel-package" class="btn btn-outline btn-sm">View Details &rarr;</a>
+                            </div>
+                        </div>
+                    </article>
                 </div>
 
+                <div class="text-center mt-45">
+                    <a href="works.html" class="btn btn-primary">Explore All Projects &rarr;</a>
+                </div>
             </div>
-
         </section>
-
-
-
-
-        <section class="section light-section">
-
-            <div class="section-heading">
-
-                <p class="eyebrow">SELECTED WORK</p>
-
-                <h2>Some of My Work</h2>
-
-                <p>
-                    A selection of projects demonstrating conceptual thinking
-                    and visual design.
-                </p>
-
-            </div>
-
-            <div class="project-grid">
-
-                <article class="project-card">
-
-                    <img src="images/1_posterkopi.png"
-                         alt="Coffee Culture Campaign">
-
-                    <div class="project-content">
-
-                        <p class="project-type">CONCEPTUAL CAMPAIGN</p>
-
-                        <h3>Coffee Culture Campaign</h3>
-
-                        <p>
-                            A minimalist poster series exploring coffee
-                            consumption as a mindful daily ritual.
-                        </p>
-
-                        <a href="pages/works.html" class="text-link">
-                            View project →
-                        </a>
-
-                    </div>
-
-                </article>
-
-
-                <article class="project-card">
-
-                    <img src="images/2_posterpaketwisata.png"
-                         alt="Family Travel Package">
-
-                    <div class="project-content">
-
-                        <p class="project-type">INFORMATION DESIGN</p>
-
-                        <h3>Family Travel Package</h3>
-
-                        <p>
-                            A promotional design balancing information density
-                            with visual clarity.
-                        </p>
-
-                        <a href="pages/works.html" class="text-link">
-                            View project →
-                        </a>
-
-                    </div>
-
-                </article>
-
-            </div>
-
-        </section>
-
     </main>
 
-
-    
-
     <footer>
-
-        <div>
-            <h3>Farel <span>Akbar</span></h3>
-
-            <p>
-                Conceptual designer and visual storyteller.
-            </p>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Farel <span>Akbar</span></h3>
+                    <p>Informatics Engineering S-1 | Web Programming 1</p>
+                </div>
+                <ul class="footer-nav">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="works.html">Works</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="sitemap.html">Sitemap</a></li>
+                </ul>
+            </div>
+            <div class="copyright">
+                <p>&copy; <span id="year-display"></span> Farel Akbar. All Rights Reserved.</p>
+            </div>
         </div>
-
-        <div class="footer-links">
-
-            <a href="pages/sitemap.html">Sitemap</a>
-            <a href="pages/contact.html">Contact</a>
-
-        </div>
-
-        <p class="copyright">
-            © <span class="current-year"></span> Farel Akbar
-        </p>
-
     </footer>
 
-
     <script src="js/script.js"></script>
-
 </body>
-
 </html>

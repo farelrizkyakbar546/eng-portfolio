@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Farel Akbar - Direct Channels and Interactive Inquiry Form">
+    <title>Contact | Farel Akbar Portfolio</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%231a1a1a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='28' font-weight='bold' fill='%23d4af37'%3EFA%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav class="navbar" aria-label="Main navigation">
+                <a href="index.html" class="logo">Farel <span>Akbar</span></a>
+                <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">&#9776;</button>
+                <ul id="nav-links" class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="works.html">Works</a></li>
+                    <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+                    <li><a href="sitemap.html">Sitemap</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="section section-compact-bottom">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Let's Connect</span>
+                    <h1>Get In Touch</h1>
+                    <p>Feel free to reach out via the interactive form below or connect through any of my direct communication channels.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-compact-top">
+            <div class="container">
+                <div class="grid-2-start">
+
+                    <div>
+                        <div class="card card-pad mb-25">
+                            <h3>Communication Channels</h3>
+                            <p>Available for freelance projects, design consultations, or academic collaborations.</p>
+
+                            <ul class="sitemap-links mt-20">
+                                <li>
+                                    <a href="mailto:farelrizkyakbar546@gmail.com"><strong>Direct Email</strong></a>
+                                    <span>farelrizkyakbar546@gmail.com</span>
+                                </li>
+                                <li>
+                                    <a href="https://wa.me/6283832126684" target="_blank" rel="noopener noreferrer"><strong>WhatsApp</strong></a>
+                                    <span>+62 838 3212 6684 (Fast Response)</span>
+                                </li>
+                                <li>
+                                    <a href="https://www.linkedin.com/in/farel-akbar-527560332" target="_blank" rel="noopener noreferrer"><strong>LinkedIn</strong></a>
+                                    <span>linkedin.com/in/farel-akbar-527560332</span>
+                                </li>
+                                <li>
+                                    <a href="https://www.instagram.com/justf4yy" target="_blank" rel="noopener noreferrer"><strong>Instagram</strong></a>
+                                    <span>@justf4yy</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="card card-pad card-highlight">
+                            <span class="eyebrow">CAMPUS</span>
+                            <h4>Universitas Pamulang</h4>
+                            <p class="small-text mb-0">
+                                S-1 Informatics Engineering Program<br>
+                                Jl. Surya Kencana No. 1, Pamulang Barat, South Tangerang, Banten.
+                            </p>
+                            <iframe
+                                class="map-frame"
+                                title="Map of Universitas Pamulang, South Tangerang"
+                                src="https://www.openstreetmap.org/export/embed.html?bbox=106.7270%2C-6.3530%2C106.7475%2C-6.3390&amp;layer=mapnik&amp;marker=-6.3461%2C106.7372"
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+                    </div>
+
+                    <div class="form-box">
+                        <h3>Send a Message</h3>
+                        <p class="small-text mb-20">
+                            Please fill out the form below, and I will get back to you as soon as possible.
+                        </p>
+
+                        <form id="contact-form" onsubmit="sendMessage(event)" novalidate>
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" class="form-control" placeholder="e.g. John Doe" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" class="form-control" placeholder="e.g. user@domain.com" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject">Discussion Topic</label>
+                                <select id="subject" name="subject" class="form-control">
+                                    <option value="Project Collaboration">Project Collaboration</option>
+                                    <option value="Job Opportunity">Job Opportunity / Internship</option>
+                                    <option value="Graphic Design Inquiries">Graphic Design Inquiries</option>
+                                    <option value="Web Layout Consultation">Web Layout Consultation</option>
+                                    <option value="General Inquiry">General Inquiry</option>
+                                </select>
+                            </div>
+
+                            <fieldset class="fieldset-group">
+                                <legend>Sender Role:</legend>
+                                <div class="options-group">
+                                    <label class="option-item">
+                                        <input type="radio" name="category" value="Student" checked> Student / Peer
+                                    </label>
+                                    <label class="option-item">
+                                        <input type="radio" name="category" value="Lecturer"> Lecturer / Academic
+                                    </label>
+                                    <label class="option-item">
+                                        <input type="radio" name="category" value="Professional"> Professional / Client
+                                    </label>
+                                </div>
+                            </fieldset>
+
+                            <fieldset class="fieldset-group">
+                                <legend>Preferred Reply Channel:</legend>
+                                <div class="options-group">
+                                    <label class="option-item">
+                                        <input type="checkbox" name="preference" value="Email" checked> Email
+                                    </label>
+                                    <label class="option-item">
+                                        <input type="checkbox" name="preference" value="WhatsApp"> WhatsApp
+                                    </label>
+                                </div>
+                            </fieldset>
+
+                            <div class="form-group">
+                                <label for="message">Your Message *</label>
+                                <textarea id="message" name="message" rows="4" class="form-control" placeholder="Write your message or inquiry here (min. 10 characters)..." required></textarea>
+                            </div>
+
+                            <div class="btn-group">
+                                <button type="submit" class="btn btn-primary">Send Message</button>
+                                <button type="button" class="btn btn-outline" onclick="resetForm()">Reset Form</button>
+                            </div>
+                        </form>
+
+                        <div id="form-notification" class="alert-box alert-success" aria-live="polite"></div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-alt">
+            <div class="container">
+                <div class="estimator-card">
+                    <span class="eyebrow">Interactive Calculator</span>
+                    <h2>Quick Project Estimator</h2>
+                    <p class="small-text">Estimate project budget and turnaround time based on service type, quantity, and speed.</p>
+
+                    <div class="estimator-grid">
+                        <div class="form-group mb-0">
+                            <label for="est-type">Service Type</label>
+                            <select id="est-type" class="form-control">
+                                <option value="poster">Poster / Event Design</option>
+                                <option value="promotional">Promotional Brochure</option>
+                                <option value="web-ui">Web UI &amp; Layout Design</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group mb-0">
+                            <label for="est-qty">Quantity (Items / Pages)</label>
+                            <input type="number" id="est-qty" class="form-control" min="1" max="20" value="2">
+                        </div>
+
+                        <fieldset class="fieldset-group mb-0">
+                            <legend>Turnaround Speed</legend>
+                            <div class="options-group">
+                                <label class="option-item">
+                                    <input type="radio" name="est-urgency" value="standard" checked> Standard
+                                </label>
+                                <label class="option-item">
+                                    <input type="radio" name="est-urgency" value="express"> Express (+30%)
+                                </label>
+                            </div>
+                        </fieldset>
+                    </div>
+
+                    <div class="btn-group">
+                        <button type="button" id="est-calc" class="btn btn-primary">Calculate Estimate</button>
+                    </div>
+
+                    <div id="est-output" class="estimator-output" aria-live="polite">
+                        Select your project parameters above and click <strong>Calculate Estimate</strong>.
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Farel <span>Akbar</span></h3>
+                    <p>Informatics Engineering S-1 | Web Programming 1</p>
+                </div>
+                <ul class="footer-nav">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="works.html">Works</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="sitemap.html">Sitemap</a></li>
+                </ul>
+            </div>
+            <div class="copyright">
+                <p>&copy; <span id="year-display"></span> Farel Akbar. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

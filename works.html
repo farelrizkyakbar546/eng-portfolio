@@ -14,7 +14,6 @@
         <div class="container">
             <nav class="navbar" aria-label="Main navigation">
                 <a href="index.html" class="logo">Farel <span>Akbar</span></a>
-                <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">&#9776;</button>
                 <ul id="nav-links" class="nav-links">
                     <li><a href="index.html">Home</a></li>
                     <li><a href="about.html">About</a></li>
@@ -22,6 +21,13 @@
                     <li><a href="contact.html">Contact</a></li>
                     <li><a href="sitemap.html">Sitemap</a></li>
                 </ul>
+                <div class="nav-actions">
+                    <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode" title="Toggle Light / Dark Theme">
+                        <span class="theme-icon" aria-hidden="true">&#9790;</span>
+                        <span class="theme-label">Dark</span>
+                    </button>
+                    <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">&#9776;</button>
+                </div>
             </nav>
         </div>
     </header>
@@ -46,11 +52,12 @@
                     <button type="button" class="filter-btn" data-filter="web-ui">Web UI</button>
                 </div>
                 <p id="filter-status" class="filter-status">Showing 4 of 4 projects</p>
+                <p class="works-hint">Click any artwork image to preview in full size</p>
 
                 <div class="grid-2-stretch">
 
                     <article id="coffee-campaign" class="card" data-category="poster">
-                        <img src="images/1_posterkopi.png" alt="Coffee Culture Campaign Poster">
+                        <img src="images/1_posterkopi.png" alt="Coffee Culture Campaign Poster" class="lightbox-trigger">
                         <div class="card-body">
                             <span class="card-tag">Conceptual Campaign</span>
                             <h3>Coffee Culture Campaign</h3>
@@ -65,7 +72,7 @@
                     </article>
 
                     <article id="travel-package" class="card" data-category="promotional">
-                        <img src="images/2_posterpaketwisata.png" alt="Family Travel Package Poster">
+                        <img src="images/2_posterpaketwisata.png" alt="Family Travel Package Poster" class="lightbox-trigger">
                         <div class="card-body">
                             <span class="card-tag">Information Design</span>
                             <h3>Family Travel Package</h3>
@@ -80,7 +87,7 @@
                     </article>
 
                     <article id="brin-portal" class="card" data-category="web-ui">
-                        <img src="images/works/brin_2.jpeg" alt="BRIN LAPAN Web Layout Design">
+                        <img src="images/works/brin_2.jpeg" alt="BRIN LAPAN Web Layout Design" class="lightbox-trigger">
                         <div class="card-body">
                             <span class="card-tag">Web UI &amp; Layout Design</span>
                             <h3>BRIN / LAPAN Research Portal</h3>
@@ -95,7 +102,7 @@
                     </article>
 
                     <article id="kurma-fest" class="card" data-category="poster">
-                        <img src="images/works/kurma_2.jpg" alt="KURMA FEST 2025 Event Poster — Masjid An-Nahl The Icon BSD">
+                        <img src="images/works/kurma_2.jpg" alt="KURMA FEST 2025 Event Poster — Masjid An-Nahl The Icon BSD" class="lightbox-trigger">
                         <div class="card-body">
                             <span class="card-tag">Community Event Poster</span>
                             <h3>KURMA FEST 2025 &mdash; Kajian Akbar</h3>
@@ -122,6 +129,21 @@
                 </div>
             </div>
         </section>
+
+        <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Artwork preview">
+            <div class="lightbox-dialog">
+                <img id="lightbox-img" src="" alt="">
+                <div class="lightbox-info">
+                    <h3 id="lightbox-title" class="lightbox-title"></h3>
+                    <p id="lightbox-meta" class="lightbox-meta"></p>
+                    <div class="lightbox-controls">
+                        <button type="button" id="lightbox-prev" class="lightbox-btn">&larr; Prev</button>
+                        <button type="button" id="lightbox-next" class="lightbox-btn">Next &rarr;</button>
+                        <button type="button" id="lightbox-close" class="lightbox-btn">Close &times;</button>
+                    </div>
+                </div>
+            </div>
+        </div>
     </main>
 
     <footer>

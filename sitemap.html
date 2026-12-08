@@ -14,7 +14,6 @@
         <div class="container">
             <nav class="navbar" aria-label="Main navigation">
                 <a href="index.html" class="logo">Farel <span>Akbar</span></a>
-                <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">&#9776;</button>
                 <ul id="nav-links" class="nav-links">
                     <li><a href="index.html">Home</a></li>
                     <li><a href="about.html">About</a></li>
@@ -22,6 +21,13 @@
                     <li><a href="contact.html">Contact</a></li>
                     <li><a href="sitemap.html" class="active" aria-current="page">Sitemap</a></li>
                 </ul>
+                <div class="nav-actions">
+                    <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode" title="Toggle Light / Dark Theme">
+                        <span class="theme-icon" aria-hidden="true">&#9790;</span>
+                        <span class="theme-label">Dark</span>
+                    </button>
+                    <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">&#9776;</button>
+                </div>
             </nav>
         </div>
     </header>
@@ -58,7 +64,7 @@
                                 <ul class="sitemap-sublist">
                                     <li>Full Biography &amp; Creative Journey</li>
                                     <li>Multimedia Feature: Native Video Player (Flatline Edits)</li>
-                                    <li>Multimedia Feature: Native Audio Player (Flatline Track)</li>
+                                    <li>Multimedia Feature: Synced Audio Player &amp; Playlist (Flatline, Confident &amp; Friends)</li>
                                     <li>Education &amp; Career Experience Table</li>
                                     <li>Core Competencies &amp; Skillsets</li>
                                 </ul>
@@ -67,6 +73,7 @@
                                 <a href="works.html">Portfolio Page (works.html)</a>
                                 <ul class="sitemap-sublist">
                                     <li>Interactive Category Filter (All, Poster, Promotional, Web UI)</li>
+                                    <li>Interactive Artwork Lightbox Preview</li>
                                     <li>Coffee Culture Campaign (Poster)</li>
                                     <li>Family Travel Package (Promotional Design)</li>
                                     <li>BRIN / LAPAN Research Portal (Web UI Layout)</li>
@@ -127,11 +134,15 @@
                                     </tr>
                                     <tr>
                                         <td><code>css/style.css</code></td>
-                                        <td>Pure CSS3 stylesheet</td>
+                                        <td>Pure CSS3 stylesheet with Light &amp; Dark Luxury themes</td>
+                                    </tr>
+                                    <tr>
+                                        <td><code>js/lyrics-data.js</code></td>
+                                        <td>Audio playlist metadata &amp; LRC synchronized lyrics data</td>
                                     </tr>
                                     <tr>
                                         <td><code>js/script.js</code></td>
-                                        <td>Filter, estimator, form validation, dialog boxes &amp; DOM handling</td>
+                                        <td>Theme toggle, synced lyrics, lightbox, filter, estimator &amp; validation</td>
                                     </tr>
                                 </tbody>
                             </table>

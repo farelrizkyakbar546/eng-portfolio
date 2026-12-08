@@ -14,7 +14,6 @@
         <div class="container">
             <nav class="navbar" aria-label="Main navigation">
                 <a href="index.html" class="logo">Farel <span>Akbar</span></a>
-                <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">&#9776;</button>
                 <ul id="nav-links" class="nav-links">
                     <li><a href="index.html">Home</a></li>
                     <li><a href="about.html" class="active" aria-current="page">About</a></li>
@@ -22,6 +21,13 @@
                     <li><a href="contact.html">Contact</a></li>
                     <li><a href="sitemap.html">Sitemap</a></li>
                 </ul>
+                <div class="nav-actions">
+                    <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode" title="Toggle Light / Dark Theme">
+                        <span class="theme-icon" aria-hidden="true">&#9790;</span>
+                        <span class="theme-label">Dark</span>
+                    </button>
+                    <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">&#9776;</button>
+                </div>
             </nav>
         </div>
     </header>
@@ -70,7 +76,7 @@
                             <p>Visual motion edit showcasing composition, rhythm, and pacing.</p>
                         </div>
                         <div class="video-wrapper">
-                            <video controls preload="metadata">
+                            <video id="showcase-video" controls preload="metadata">
                                 <source src="media/flatline-edits.mp4" type="video/mp4">
                                 Your browser does not support the HTML5 video player.
                             </video>
@@ -79,14 +85,26 @@
 
                     <div class="media-container">
                         <div>
-                            <h3>2. Audio Track &amp; Sound Narrative</h3>
-                            <p>Original sound production accompanying the visual presentation.</p>
+                            <h3>2. Audio Track &amp; Synced Lyrics</h3>
+                            <p class="now-playing">
+                                <span id="eq-bars" class="eq-bars" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+                                <span>Now Playing: <strong id="now-playing-title">Flatline &mdash; Justin Bieber</strong></span>
+                            </p>
+                        </div>
+                        <div id="lyrics-stage" class="lyrics-stage">
+                            <div id="lyrics-box" class="lyrics-box" aria-label="Synchronized song lyrics"></div>
+                            <div id="lyrics-spotlight" class="lyrics-spotlight" aria-hidden="true"></div>
                         </div>
                         <div class="audio-box">
-                            <audio controls>
+                            <audio id="audio-player" controls preload="metadata">
                                 <source src="media/Flatline.mp3" type="audio/mpeg">
                                 Your browser does not support the HTML5 audio player.
                             </audio>
+                            <div class="track-controls">
+                                <button type="button" id="prev-track" class="track-btn" aria-label="Previous song" title="Previous Song">&lsaquo;</button>
+                                <span id="track-indicator" class="track-indicator">Track 1 / 3</span>
+                                <button type="button" id="next-track" class="track-btn" aria-label="Next song" title="Next Song">&rsaquo;</button>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -208,6 +226,7 @@
         </div>
     </footer>
 
+    <script src="js/lyrics-data.js"></script>
     <script src="js/script.js"></script>
 </body>
 </html>
